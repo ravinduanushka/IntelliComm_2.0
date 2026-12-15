@@ -14,7 +14,6 @@ This file is newer than README.md, which describes only the first version.
 | constraints/ | Pin file for the Nexys A7-100T |
 | bitstream/ | Ready-built top.bit |
 | backend/ | Python backend (host mode) |
-| frontend/ | React web interface |
 | shared/ | Vocabulary, sample profile, model files |
 | tools/ | board_mirror.py (laptop screen), make_voice.py (voice clips) |
 | docs/ | Documentation and presentation script |
@@ -43,9 +42,7 @@ and choose bitstream/top.bit. Connect a VGA monitor and a speaker to the audio j
 
 Open http://127.0.0.1:8080. Use your board's COM port.
 
-## 5. Web interface (host mode)
-
-Backend:
+## 5. Backend (host mode)
 
     pip install -r backend/requirements.txt
     cd backend
@@ -55,14 +52,6 @@ Backend:
 Use --simulate without a board, or --port with a board. Do not run the backend and
 board_mirror.py at the same time: both need the serial port.
 
-Frontend (second terminal):
-
-    cd frontend
-    npm install
-    npm run dev
-
-Open http://127.0.0.1:5173.
-
 ## Test results (14 December 2026)
 
 | Part | Result |
@@ -70,7 +59,6 @@ Open http://127.0.0.1:5173.
 | RTL testbenches | 6 of 6 pass (477 checks), lint clean |
 | VGA sync testbench | pass |
 | Backend | 159 tests pass |
-| Frontend | 113 tests pass, type check clean |
 
 ## Known limitation
 
