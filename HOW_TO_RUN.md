@@ -15,7 +15,6 @@ This file is newer than README.md, which describes only the first version.
 | bitstream/ | Ready-built top.bit |
 | backend/ | Python backend (host mode) |
 | frontend/ | React web interface |
-| ml/ | Word prediction model (synthetic data) |
 | shared/ | Vocabulary, sample profile, model files |
 | tools/ | board_mirror.py (laptop screen), make_voice.py (voice clips) |
 | docs/ | Documentation and presentation script |
@@ -71,7 +70,6 @@ Open http://127.0.0.1:5173.
 | RTL testbenches | 6 of 6 pass (477 checks), lint clean |
 | VGA sync testbench | pass |
 | Backend | 159 tests pass |
-| ML | 44 tests pass |
 | Frontend | 113 tests pass, type check clean |
 
 ## Known limitation
